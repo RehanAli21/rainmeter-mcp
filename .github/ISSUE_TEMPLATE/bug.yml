@@ -1,0 +1,39 @@
+name: Bug
+description: Something does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Found a way past the safety check?** Do not post it here. [Report it privately](https://github.com/RehanAli21/rainmeter-mcp/security/advisories/new).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can someone else see it happen?
+      description: The words you gave the AI app, or the widget's code. Remove anything private first.
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: AI app
+      placeholder: Claude Desktop, Claude Code, ...
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions of rainmeter-mcp, Rainmeter, Node.js and Windows
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Errors from Rainmeter's log
+      render: text
