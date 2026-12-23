@@ -71,6 +71,10 @@ npm test
 
 The tests start the real server and talk to it with a real MCP client, using a stand-in for Rainmeter. They also try to get past the safety check: programs hidden in variables and included files, commands from websites, files swapped while you read the question, and names that point outside the widget folder.
 
+## Help out
+
+Bug reports, ideas and code are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md). If you find a way past the safety check, please [report it privately](SECURITY.md), not in an issue.
+
 ## Code
 
 | File | Job |
