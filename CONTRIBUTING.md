@@ -38,7 +38,7 @@ The README lists [what each file does](README.md#code).
 2. Add a test for any change in behaviour. Safety tests are in `tests/safety.test.mjs`, the rest in `tests/server.test.mjs`.
 3. Open the pull request and fill in the template.
 
-GitHub runs the tests on Windows. If this is your first time here, they wait until a maintainer has looked at the change and started them. A maintainer reads every change before it is merged.
+GitHub runs the tests on Windows, and they must pass before a merge. They wait until a maintainer has looked at the change and started them, so do not worry if nothing happens at first. A maintainer reads every change before it is merged.
 
 You may use AI tools to write code. Read and test it yourself first, because you are the one answering questions about it.
 
