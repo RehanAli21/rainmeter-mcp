@@ -1,2 +1,5 @@
 node_modules/
 dist/
+mcp-publisher*
+.mcpregistry_*
+*.tgz

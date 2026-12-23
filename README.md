@@ -37,39 +37,35 @@ There is no delete tool, on purpose.
 
 You need Windows, [Rainmeter](https://www.rainmeter.net) and Node.js 22 or newer.
 
-1. Get the code and build it:
+1. Start Rainmeter. Turn on its log file so errors can be read (Rainmeter's Debug window).
+2. Connect your app:
+
+**Claude Code**
+
+```
+claude mcp add rainmeter -- cmd /c npx -y rainmeter-mcp
+```
+
+**Claude Desktop** (Settings > Developer > Edit Config), and other apps that use the same format
+
+```json
+{
+  "mcpServers": {
+    "rainmeter": { "command": "cmd", "args": ["/c", "npx", "-y", "rainmeter-mcp"] }
+  }
+}
+```
+
+3. Say: "make me a clock widget and show it".
+
+If Rainmeter is in an unusual place, set `RAINMETER_EXE`, `RAINMETER_SETTINGS` or `RAINMETER_SKINS`.
+
+## Build and test it yourself
 
 ```
 git clone https://github.com/RehanAli21/rainmeter-mcp.git
 cd rainmeter-mcp
 npm install
-npm run build
-```
-
-2. Start Rainmeter. Turn on its log file so errors can be read (Rainmeter's Debug window).
-3. Connect your app. Replace `C:\path\to` with where you put the folder:
-
-**Claude Code**
-
-```
-claude mcp add rainmeter -- node C:\path\to\rainmeter-mcp\dist\index.js
-```
-
-**Claude Desktop** (Settings > Developer > Edit Config)
-
-```json
-{
-  "mcpServers": {
-    "rainmeter": { "command": "node", "args": ["C:\\path\\to\\rainmeter-mcp\\dist\\index.js"] }
-  }
-}
-```
-
-If Rainmeter is in an unusual place, set `RAINMETER_EXE`, `RAINMETER_SETTINGS` or `RAINMETER_SKINS`.
-
-## Tests
-
-```
 npm test
 ```
 

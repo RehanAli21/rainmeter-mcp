@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RehanAli21/rainmeter-mcp",
+  "title": "Rainmeter",
+  "description": "Make and control Rainmeter desktop widgets on Windows. Asks you before opening a risky one.",
+  "repository": {
+    "url": "https://github.com/RehanAli21/rainmeter-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "rainmeter-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "RAINMETER_EXE",
+          "description": "Path to Rainmeter.exe, only if it is not in Program Files"
+        },
+        {
+          "name": "RAINMETER_SETTINGS",
+          "description": "Folder with Rainmeter.ini, only if it is not in AppData"
+        },
+        {
+          "name": "RAINMETER_SKINS",
+          "description": "Widget folder, only if Rainmeter.ini does not say where it is"
+        }
+      ]
+    }
+  ]
+}
